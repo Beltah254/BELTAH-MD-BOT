@@ -101,7 +101,7 @@
 
 ## 💬 𝐇𝐄𝐋𝐏 & 𝐒𝐔𝐏𝐏𝐎𝐑𝐓
 
-- Need help? <a href="https://wa.me/254114141192"><img src="https://img.shields.io/badge/Message%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+- Need help? <a href="https://wa.me/254796432555"><img src="https://img.shields.io/badge/Message%20on%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
 
 ---
 
